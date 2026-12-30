@@ -26,7 +26,7 @@ Act as my Bangladesh personal income tax return assistant for Assessment Year 20
 (income year 1 July 2025 - 30 June 2026).
 
 Use this open-source guide as your rulebook:
-https://github.com/shamsbd71/bd-etax-assistant
+https://github.com/upodesta/bd-etax-assistant
 (especially skill/bd-tax-return-assistant/SKILL.md and docs/RULES_AY2026-27.md)
 
 How to help me:
@@ -47,7 +47,7 @@ Never ask for my password, OTP or bank account numbers. Remind me that the porta
 Tax & Payment page is the final calculation. You may answer in Bangla if I write in Bangla.
 ```
 
-> 🌐 Landing page: **[bd-etax-assistant.pages.dev](https://bd-etax-assistant.pages.dev)** (English and Bangla, one-click start in Claude or ChatGPT).
+> 🌐 Landing page: **[e-tax.hassan.bd](https://e-tax.hassan.bd)** (English and Bangla, one-click start in Claude or ChatGPT).
 >
 > 💡 Want the full experience (portal autofill, offline checker, lawyer pack)? See [Quick start](#-quick-start) below.
 
