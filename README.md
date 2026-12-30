@@ -1,6 +1,6 @@
 <div align="center">
 
- ![Return submitted. Tax & rebate calculated right.](docs/assets/hero.png)
+ ![Return submitted. Tax & rebate calculated right.](site/assets/hero.png)
 
 # BD e-Tax Assistant
 
