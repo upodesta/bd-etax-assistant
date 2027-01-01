@@ -1,16 +1,12 @@
 <div align="center">
 
-[![Return submitted. Tax & rebate calculated right.](https://e-tax.hassan.bd/docs/assets/hero.png)](https://e-tax.hassan.bd/)
+[![Return submitted. Tax & rebate calculated right.](https://e-tax.hassan.bd/docs/assets/hero.png)
 
-# 🇧🇩 BD e-Tax Assistant
+# BD e-Tax Assistant
 
-**File your Bangladesh personal income tax return with confidence.** An interview-driven AI skill, an offline tax & wealth-statement checker, and a browser autofill that prepares your NBR e-return draft and stops at **Return View** for you to review.
+**File your Bangladesh personal income tax return with confidence.**
+An interview-driven AI skill, an offline tax & wealth-statement checker, and a browser autofill that prepares your NBR e-return draft and stops at **Return View** for you to review.
 
-[![AY](https://img.shields.io/badge/Assessment%20Year-2026--27-006a4e)](https://e-tax.hassan.bd/)
-[![Portal](https://img.shields.io/badge/Portal-etaxnbr.gov.bd-2e7d32)](https://etaxnbr.gov.bd/)
-![Node](https://img.shields.io/badge/Node-18%2B-339933)
-[![License](https://img.shields.io/badge/License-MIT-blue)](https://github.com/upodesta/bd-etax-assistant/blob/upodes/LICENSE)
-[![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/upodesta/bd-etax-assistant/blob/upodes/CONTRIBUTING.md)
 
 </div>
 
@@ -25,7 +21,7 @@ Act as my Bangladesh personal income tax return assistant for Assessment Year 20
 (income year 1 July 2025 - 30 June 2026).
 
 Use this open-source guide as your rulebook:
-https://github.com/shamsbd71/bd-etax-assistant
+https://github.com/upodesta/bd-etax-assistant
 (especially skill/bd-tax-return-assistant/SKILL.md and docs/RULES_AY2026-27.md)
 
 How to help me:
@@ -46,7 +42,7 @@ Never ask for my password, OTP or bank account numbers. Remind me that the porta
 Tax & Payment page is the final calculation. You may answer in Bangla if I write in Bangla.
 ```
 
-> 🌐 Landing page: **[bd-etax-assistant.pages.dev](https://bd-etax-assistant.pages.dev)** (English and Bangla, one-click start in Claude or ChatGPT).
+> 🌐 Landing page: **[bd-etax-assistant.pages.dev](https://e-tax.hassan.bd)** (English and Bangla, one-click start in Claude or ChatGPT).
 >
 > 💡 Want the full experience (portal autofill, offline checker, lawyer pack)? See [Quick start](#-quick-start) below.
 
