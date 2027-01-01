@@ -1,17 +1,16 @@
 <div align="center">
 
-![Return submitted. Tax & rebate calculated right.](docs/assets/hero.png)
+[![Return submitted. Tax & rebate calculated right.](https://e-tax.hassan.bd/docs/assets/hero.png)](https://e-tax.hassan.bd/)
 
 # 🇧🇩 BD e-Tax Assistant
 
-**File your Bangladesh personal income tax return with confidence.**
-An interview-driven AI skill, an offline tax & wealth-statement checker, and a browser autofill that prepares your NBR e-return draft and stops at **Return View** for you to review.
+**File your Bangladesh personal income tax return with confidence.** An interview-driven AI skill, an offline tax & wealth-statement checker, and a browser autofill that prepares your NBR e-return draft and stops at **Return View** for you to review.
 
-![AY](https://img.shields.io/badge/Assessment%20Year-2026--27-006a4e)
-![Portal](https://img.shields.io/badge/Portal-etaxnbr.gov.bd-2e7d32)
-![Node](https://img.shields.io/badge/Node-%3E%3D18-339933)
-![License](https://img.shields.io/badge/License-MIT-blue)
-![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
+[![AY](https://img.shields.io/badge/Assessment%20Year-2026--27-006a4e)](https://e-tax.hassan.bd/)
+[![Portal](https://img.shields.io/badge/Portal-etaxnbr.gov.bd-2e7d32)](https://etaxnbr.gov.bd/)
+![Node](https://img.shields.io/badge/Node-18%2B-339933)
+[![License](https://img.shields.io/badge/License-MIT-blue)](https://github.com/upodesta/bd-etax-assistant/blob/upodes/LICENSE)
+[![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/upodesta/bd-etax-assistant/blob/upodes/CONTRIBUTING.md)
 
 </div>
 
