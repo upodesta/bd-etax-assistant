@@ -1,6 +1,7 @@
 <div align="center">
 
-!Return submitted. Tax & rebate calculated right.[https://e-tax.hassan.bd/docs/assets/hero.png] (https://e-tax.hassan.bd/docs/assets/hero.png)
+[![Return submitted. Tax & rebate calculated right.](https://e-tax.hassan.bd/docs/assets/hero.png)](https://e-tax.hassan.bd/)
+
 
 # BD e-Tax Assistant
 
@@ -42,7 +43,7 @@ Never ask for my password, OTP or bank account numbers. Remind me that the porta
 Tax & Payment page is the final calculation. You may answer in Bangla if I write in Bangla.
 ```
 
-> 🌐 Landing page: **[bd-etax-assistant.pages.dev](https://e-tax.hassan.bd)** (English and Bangla, one-click start in Claude or ChatGPT).
+> 🌐 Landing page: **[e-tax.hassan.bd](https://e-tax.hassan.bd)** (English and Bangla, one-click start in Claude or ChatGPT).
 >
 > 💡 Want the full experience (portal autofill, offline checker, lawyer pack)? See [Quick start](#-quick-start) below.
 
