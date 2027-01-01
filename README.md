@@ -1,10 +1,10 @@
 <div align="center">
 
-[![Return submitted. Tax & rebate calculated right.](https://e-tax.hassan.bd/docs/assets/hero.png)
+[https://e-tax.hassan.bd/docs/assets/hero.png](https://e-tax.hassan.bd/docs/assets/hero.png)
 
 # BD e-Tax Assistant
 
-**File your Bangladesh personal income tax return with confidence.**
+#File your Bangladesh personal income tax return with confidence.
 An interview-driven AI skill, an offline tax & wealth-statement checker, and a browser autofill that prepares your NBR e-return draft and stops at **Return View** for you to review.
 
 
