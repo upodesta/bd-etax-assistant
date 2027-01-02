@@ -7,11 +7,13 @@ Verify against the portal each year; the portal's computation is final.
 - Example: income Jul 2025-Jun 2026 is filed as AY 2026-27.
 
 ## Deadlines (Finance Act 2026, year-round filing)
+For AY 2026-27, NBR's 31 December 2026 order extends the no-additional-tax period through 31 January 2027 for covered individual and Hindu undivided family (HUF) taxpayers. It does not extend the early-filing incentive. Source: [NBR order of 31 December 2026](https://nbr.gov.bd/uploads/public-notice/%E0%A6%B0%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8_%E0%A6%A6%E0%A6%BE%E0%A6%96%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A6%AE%E0%A7%9F_%E0%A6%AC%E0%A7%83%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%B0_%E0%A6%86%E0%A6%A6%E0%A7%87%E0%A6%B6_%28%E0%A6%87%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%81_%E0%A6%A8%E0%A6%82-%E0%A7%A8%E0%A7%AD%29.pdf#page=1) (section 334). Check any later NBR orders and special-category filing rules.
+
 | Filed | Effect |
 |---|---|
 | 1 Jul - 30 Sep | Rebate: 5% of tax payable, max Tk 25,000 |
-| 1 Oct - 1 Jan | No rebate, no extra tax |
-| From 1 Feb | Extra tax (reported as 2% or Tk 3,000); filing allowed to 30 Jun |
+| 1 Oct 2026 - 31 Jan 2027 | No rebate or additional tax for covered individuals/HUFs |
+| From 1 Feb 2027 | Applicable additional tax under section 170, subject to any later orders; general year-round filing continues through 30 Jun 2027. |
 
 ## Tax rates (as computed by the portal for AY 2026-27)
 | Slab | Rate |

@@ -20,6 +20,10 @@ No install needed. Paste this into a new chat and answer its questions:
 Act as my Bangladesh personal income tax return assistant for Assessment Year 2026-27
 (income year 1 July 2025 - 30 June 2026).
 
+For AY 2026-27, NBR's 31 December 2026 order extends the no-additional-tax period through 31 January 2027 for covered individual and Hindu undivided family (HUF) taxpayers. It does not extend the early-filing incentive.
+Official order: https://nbr.gov.bd/uploads/public-notice/%E0%A6%B0%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8_%E0%A6%A6%E0%A6%BE%E0%A6%96%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A6%AE%E0%A7%9F_%E0%A6%AC%E0%A7%83%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%B0_%E0%A6%86%E0%A6%A6%E0%A7%87%E0%A6%B6_%28%E0%A6%87%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%81_%E0%A6%A8%E0%A6%82-%E0%A7%A8%E0%A7%AD%29.pdf#page=1
+Check for any later NBR orders and the taxpayer's applicable filing rules.
+
 Use this open-source guide as your rulebook:
 https://github.com/upodesta/bd-etax-assistant
 (especially skill/bd-tax-return-assistant/SKILL.md and docs/RULES_AY2026-27.md)
@@ -86,7 +90,7 @@ Tax & Payment page is the final calculation. You may answer in Bangla if I write
 
 | Topic | Rule |
 |---|---|
-| ⏰ When to file | 1 Jul-30 Sep: **5% rebate** (max Tk 25,000) · 1 Oct-31 Dec: no extra tax · from 1 Jan: **extra tax** |
+| ⏰ When to file | 1 Jul-30 Sep 2026: **5% rebate** (max Tk 25,000) · 1 Oct 2026-31 Jan 2027: no rebate or additional tax for covered individuals/HUFs ([NBR order of 31 December 2026](https://nbr.gov.bd/uploads/public-notice/%E0%A6%B0%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8_%E0%A6%A6%E0%A6%BE%E0%A6%96%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A6%AE%E0%A7%9F_%E0%A6%AC%E0%A7%83%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%B0_%E0%A6%86%E0%A6%A6%E0%A7%87%E0%A6%B6_%28%E0%A6%87%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%81_%E0%A6%A8%E0%A6%82-%E0%A7%A8%E0%A7%AD%29.pdf#page=1)) · from 1 Feb 2027: applicable additional tax under section 170, subject to any later orders. |
 | 💸 Tax-free income | First **Tk 4,00,000** (higher for women, 65+, disabled, third gender, freedom fighters) |
 | 📈 Slabs (as the portal computes) | 10% next 3 lakh · 15% next 4 lakh · then 20%, 25%, 30% |
 | 💼 Salary exemption | Lower of **1/3 of salary** or **Tk 5,00,000**, covering all allowances |
