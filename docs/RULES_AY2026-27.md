@@ -10,8 +10,8 @@ Verify against the portal each year; the portal's computation is final.
 | Filed | Effect |
 |---|---|
 | 1 Jul - 30 Sep | Rebate: 5% of tax payable, max Tk 25,000 |
-| 1 Oct - 31 Dec | No rebate, no extra tax |
-| From 1 Jan | Extra tax (reported as 2% or Tk 3,000); filing allowed to 30 Jun |
+| 1 Oct - 1 Jan | No rebate, no extra tax |
+| From 1 Feb | Extra tax (reported as 2% or Tk 3,000); filing allowed to 30 Jun |
 
 ## Tax rates (as computed by the portal for AY 2026-27)
 | Slab | Rate |
